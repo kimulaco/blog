@@ -152,8 +152,8 @@ importers:
         specifier: 9.1.7
         version: 9.1.7
       marked:
-        specifier: 18.3.0
-        version: 18.3.0
+        specifier: 18.4.0
+        version: 18.4.0
       microcms-js-sdk:
         specifier: 3.6.0
         version: 3.6.0
@@ -1824,6 +1824,7 @@ packages:
   '@sentry/cli@2.58.5':
     resolution: {integrity: sha512-tavJ7yGUZV+z3Ct2/ZB6mg339i08sAk6HDkgqmSRuQEu2iLS5sl9HIvuXfM6xjv8fwlgFOSy++WNABNAcGHUbg==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/core@10.50.0':
@@ -2923,8 +2924,8 @@ packages:
   markdown-table@3.0.4:
     resolution: {integrity: sha512-wiYz4+JrLyb/DqW2hkFJxP7Vd7JuTDm77fvbM8VfEQdmSMqcImWeeRbHwZjBjIFki/VaMK2BhFi7oUUZeM5bqw==}
 
-  marked@18.3.0:
-    resolution: {integrity: sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA==}
+  marked@18.4.0:
+    resolution: {integrity: sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -6960,7 +6961,7 @@ snapshots:
 
   markdown-table@3.0.4: {}
 
-  marked@18.3.0: {}
+  marked@18.4.0: {}
 
   mathml-tag-names@4.0.0: {}
 
